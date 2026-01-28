@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Cyber Security | William</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- BACKGROUND -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- ================= HERO ================= -->
+    <header class="hero">
+
+        <!-- HERO TEXT -->
+        <div class="hero-text">
+            <h1>William</h1>
+            <p>
+                Perjalanan saya dalam mempelajari dunia keamanan siber, dimulai dari
+                rasa ingin tahu hingga memahami ancaman digital secara bertahap.
+            </p>
+
+            <!-- ACTION BUTTONS -->
+            <div class="hero-actions">
+                <a href="#projects" class="btn">Lihat Project</a>
+
+                <a href="https://github.com/William24-03" target="_blank" rel="noopener" class="btn btn-outline">
+                    GitHub
+                </a>
+
+                <a href="assets/cv-william.pdf" download class="btn btn-outline">
+                    Download CV
+                </a>
+            </div>
+        </div>
+
+        <!-- HERO IMAGE -->
+        <div class="hero-image">
+            <div class="profile-wrapper">
+                <img src="assets/gue.jpeg" alt="Foto William">
+            </div>
+        </div>
+
+    </header>
+
+    <!-- ================= TENTANG SAYA ================= -->
+    <section class="card">
+        <h2>Tentang Saya</h2>
+        <p>
+            Halo, nama saya <strong>William</strong>. Saya adalah seorang pemula
+            yang baru terjun ke dunia <strong>Cyber Security</strong>.
+        </p>
+        <p>
+            Ketertarikan saya berawal dari keinginan untuk memahami bagaimana sistem
+            bekerja, bagaimana celah keamanan muncul, dan bagaimana cara melindungi
+            sistem dari ancaman digital.
+        </p>
+    </section>
+
+    <!-- ================= PROJECT ================= -->
+    <section id="projects" class="projects">
+        <h2 class="section-title">Project Cyber Security</h2>
+
+        <div class="project-grid">
+
+            <div class="project-card">
+                <img src="assets/nmap.jpg" alt="Network Scanning">
+                <div class="project-content">
+                    <h3>Network Scanning</h3>
+                    <p>Scanning jaringan menggunakan Nmap.</p>
+                    <div class="tags">
+                        <span>Nmap</span>
+                        <span>Networking</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="assets/xss.jpg" alt="Web Security Testing">
+                <div class="project-content">
+                    <h3>Web Security Testing</h3>
+                    <p>Pengujian XSS dan SQL Injection.</p>
+                    <div class="tags">
+                        <span>XSS</span>
+                        <span>SQLi</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="assets/ddos.jpg" alt="DDoS Analysis">
+                <div class="project-content">
+                    <h3>DDoS Analysis</h3>
+                    <p>Analisis pola serangan DDoS dan mitigasi.</p>
+                    <div class="tags">
+                        <span>DDoS</span>
+                        <span>Defense</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- =============== TAMBAHAN BARU DI BAWAH ============== -->
+    <!-- ===================================================== -->
+
+    <!-- ================= PROFESSIONAL SUMMARY ================= -->
+    <section class="card">
+        <h2>Professional Summary</h2>
+        <p>
+            Penggemar keamanan siber dengan pengalaman langsung dalam pengujian penetrasi dasar, pemindaian jaringan,
+            dan penilaian kerentanan web. Mahir dalam OWASP Top 10, lingkungan Linux, dan metodologi pengujian keamanan.
+        </p>
+    </section>
+
+    <!-- ================= TECHNICAL SKILLS ================= -->
+    <section class="card">
+        <h2>Technical Skills</h2>
+
+        <!-- TAMBAHAN PEMBUNGKUS ANIMASI -->
+        <div class="skills-marquee">
+            <div class="skills-track">
+
+                <!-- ISI ASLI — TIDAK DIUBAH -->
+                <div class="skills-list">
+                    <span>Network Security</span>
+                    <span>Web Application Security</span>
+                    <span>Vulnerability Assessment</span>
+                    <span>Penetration Testing (Basic)</span>
+                    <span>Linux Administration</span>
+                    <span>TCP/IP</span>
+                    <span>DNS</span>
+                    <span>HTTP / HTTPS</span>
+                </div>
+
+                <!-- DUPLIKAT UNTUK LOOP TANPA HENTI -->
+                <div class="skills-list">
+                    <span>Network Security</span>
+                    <span>Web Application Security</span>
+                    <span>Vulnerability Assessment</span>
+                    <span>Penetration Testing (Basic)</span>
+                    <span>Linux Administration</span>
+                    <span>TCP/IP</span>
+                    <span>DNS</span>
+                    <span>HTTP / HTTPS</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= TOOLS ================= -->
+    <section class="card">
+        <h2>Tools & Technologies</h2>
+        <div class="skills-list">
+            <span>Nmap</span>
+            <span>Burp Suite</span>
+            <span>Wireshark</span>
+            <span>SQLmap</span>
+            <span>Nikto</span>
+            <span>Metasploit</span>
+            <span>Git</span>
+            <span>Linux</span>
+        </div>
+    </section>
+
+    <!-- ================= TRAINING & LAB ================= -->
+    <section class="card">
+        <h2>Training & Practice Lab</h2>
+        <ul>
+            <li>TryHackMe — Pre Security & Junior Path</li>
+            <li>Hack The Box Academy (Beginner)</li>
+            <li>OWASP Top 10 Web Security Study</li>
+            <li>Basic Network Enumeration Practice</li>
+        </ul>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <p>© 2026 | Portfolio Cyber Security — William</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
